@@ -6,5 +6,10 @@ public class UserRepo {
 	{
 		return "inside user repo method";
 	}
+	
+	public String getUSerByID()
+	{
+		return "inside userID repo method";
+	}
 
 }
