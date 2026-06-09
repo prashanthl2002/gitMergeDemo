@@ -6,6 +6,11 @@ public class OrderController {
 	{
 		return "inside controller method";
 	}
+	
+	public String getOrderById()
+	{
+		return "order returned with ID";
+	}
 
 
 }

@@ -6,6 +6,11 @@ public class OrderRepo {
 	{
 		return "inside repo method";
 	}
+	
+	public String getOrderID()
+	{
+		return "inside repo order id method";
+	}
 
 
 }

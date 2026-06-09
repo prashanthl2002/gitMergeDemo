@@ -6,5 +6,11 @@ public class UserService {
 	{
 		return "inside User service method";
 	}
+	
+	public String getOrderByID()
+	{
+		return "inside USer ID service method";
+	}
+
 
 }

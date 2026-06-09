@@ -6,5 +6,10 @@ public class UserController {
 	{
 		return "inside user controller method";
 	}
-
+	
+	
+	public String getUserByID()
+	{
+		return "user returned with ID";
+	}
 }
